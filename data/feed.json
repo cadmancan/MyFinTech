@@ -1,21 +1,21 @@
 {
-  "updated_utc": "2026-12-16T09:32:57.689988+00:00",
-  "updated_human": "2026-12-16 09:32 UTC",
+  "updated_utc": "2026-12-17T01:51:11.532034+00:00",
+  "updated_human": "2026-12-17 01:51 UTC",
   "macro": {
     "vix": {
-      "value": 24.25,
-      "previous": 25.4,
-      "change_pct": -4.53
+      "value": 23.77,
+      "previous": 24.61,
+      "change_pct": -3.41
     },
     "ten_year_yield": {
-      "value": 4.839,
-      "previous": 4.859,
-      "change_pct": -0.41
+      "value": 4.895,
+      "previous": 4.839,
+      "change_pct": 1.16
     },
     "sp500": {
-      "value": 6893.46,
+      "value": 6974.08,
       "previous": 6984.58,
-      "change_pct": -1.3
+      "change_pct": -0.15
     }
   },
   "stocks": {
@@ -333,7 +333,7 @@
         }
       ],
       "veteran_signal": {
-        "score": 3,
+        "score": 4,
         "signal": "buy",
         "status_text": "\ud83d\udfe2 BUY",
         "summary": "Several bullish conditions present. Reasonable for a partial position; consider scaling in rather than going all-in.",
@@ -363,36 +363,36 @@
           {
             "label": "Buyable pullback",
             "met": true,
-            "source": "-8.3% off high"
+            "source": "-7.8% off high"
           },
           {
             "label": "Volume confirms",
-            "met": false,
+            "met": true,
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-14",
-        "last_close": 739.65
+        "as_of": "2026-12-15",
+        "last_close": 743.26
       },
       "long_term": {
-        "last": 739.65,
-        "ytd_return": 134.5,
-        "cagr_1y": 212.65,
-        "cagr_3y": 108.77,
-        "cagr_5y": 55.08,
-        "ma200": 794.31,
-        "ma50": 812.29,
-        "ma200_dist": -6.88,
+        "last": 743.26,
+        "ytd_return": 135.64,
+        "cagr_1y": 213.2,
+        "cagr_3y": 109.26,
+        "cagr_5y": 55.11,
+        "ma200": 795.97,
+        "ma50": 805.87,
+        "ma200_dist": -6.62,
         "in_uptrend": true,
         "high_52w": 1213.56,
         "low_52w": 225.52,
-        "drawdown": -39.05,
-        "range_pos": 52.0,
-        "rsi": 50.1,
+        "drawdown": -38.75,
+        "range_pos": 52.4,
+        "rsi": 50.4,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       }
     },
     "AVGO": {
@@ -401,6 +401,303 @@
         "lookback_days": 90,
         "purchases": [],
         "sales": [
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 25271,
+            "price": 349.35,
+            "value": 8828424,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 50182,
+            "price": 350.57,
+            "value": 17592304,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 54983,
+            "price": 351.47,
+            "value": 19324875,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 65157,
+            "price": 352.64,
+            "value": 22976964,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 111993,
+            "price": 353.51,
+            "value": 39590645,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 49040,
+            "price": 354.33,
+            "value": 17376343,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 18298,
+            "price": 355.33,
+            "value": 6501828,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 5970,
+            "price": 356.7,
+            "value": 2129499,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 12252,
+            "price": 357.46,
+            "value": 4379600,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 5097,
+            "price": 359.16,
+            "value": 1830639,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 22250,
+            "price": 360.01,
+            "value": 8010222,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 68020,
+            "price": 361.16,
+            "value": 24566103,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 90693,
+            "price": 362.02,
+            "value": 32832680,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 31767,
+            "price": 362.95,
+            "value": 11529833,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 4926,
+            "price": 363.93,
+            "value": 1792719,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 15285,
+            "price": 365.18,
+            "value": 5581776,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 440,
+            "price": 365.77,
+            "value": 160939,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 2431,
+            "price": 349.46,
+            "value": 849537,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 6773,
+            "price": 350.65,
+            "value": 2374952,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 5857,
+            "price": 351.58,
+            "value": 2059204,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 8347,
+            "price": 352.77,
+            "value": 2944571,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 12168,
+            "price": 353.6,
+            "value": 4302605,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 4609,
+            "price": 354.46,
+            "value": 1633706,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 1712,
+            "price": 355.48,
+            "value": 608582,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 985,
+            "price": 356.85,
+            "value": 351497,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 960,
+            "price": 357.6,
+            "value": 343296,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 563,
+            "price": 359.13,
+            "value": 202190,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 2781,
+            "price": 360.14,
+            "value": 1001549,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 8661,
+            "price": 361.26,
+            "value": 3128873,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 9318,
+            "price": 362.12,
+            "value": 3374234,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 2662,
+            "price": 363.1,
+            "value": 966572,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 441,
+            "price": 364.0,
+            "value": 160524,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "SAMUELI HENRY",
+            "role": "Director",
+            "shares": 1914,
+            "price": 365.17,
+            "value": 698935,
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml"
+          },
           {
             "date": "2026-09-23",
             "name": "SAMUELI HENRY",
@@ -548,12 +845,18 @@
         ],
         "purchase_count": 0,
         "purchase_value": 0,
-        "sale_count": 16,
-        "sale_value": 250006183,
+        "sale_count": 49,
+        "sale_value": 500012403,
         "unique_purchasers": 0,
         "unique_sellers": 1
       },
       "recent_filings": [
+        {
+          "date": "2026-12-16",
+          "type": "10-K",
+          "description": "Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
         {
           "date": "2026-12-09",
           "type": "8-K",
@@ -588,7 +891,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 56"
+            "source": "Wilder RSI 57"
           },
           {
             "label": "MACD bullish",
@@ -598,7 +901,7 @@
           {
             "label": "Buyable pullback",
             "met": true,
-            "source": "-5.7% off high"
+            "source": "-5.2% off high"
           },
           {
             "label": "Volume confirms",
@@ -606,28 +909,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-14",
-        "last_close": 348.12
+        "as_of": "2026-12-15",
+        "last_close": 349.95
       },
       "long_term": {
-        "last": 348.12,
-        "ytd_return": 0.14,
-        "cagr_1y": 2.45,
-        "cagr_3y": 45.56,
-        "cagr_5y": 41.24,
-        "ma200": 367.2,
-        "ma50": 334.46,
-        "ma200_dist": -5.2,
+        "last": 349.95,
+        "ytd_return": 0.67,
+        "cagr_1y": 2.99,
+        "cagr_3y": 45.17,
+        "cagr_5y": 40.75,
+        "ma200": 367.36,
+        "ma50": 334.21,
+        "ma200_dist": -4.74,
         "in_uptrend": false,
         "high_52w": 481.57,
         "low_52w": 291.53,
-        "drawdown": -27.71,
-        "range_pos": 29.8,
-        "rsi": 56.4,
+        "drawdown": -27.33,
+        "range_pos": 30.7,
+        "rsi": 57.0,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       }
     },
     "PLTR": {
@@ -1914,75 +2217,12 @@
             "price": 189.95,
             "value": 253963,
             "url": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000018/xslF345X06/wk-form4_1791244812.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 1308,
-            "price": 170.26,
-            "value": 222702,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 3901,
-            "price": 171.09,
-            "value": 667414,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 3990,
-            "price": 172.24,
-            "value": 687224,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 2319,
-            "price": 173.05,
-            "value": 401307,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 2129,
-            "price": 174.25,
-            "value": 370988,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 1843,
-            "price": 175.17,
-            "value": 322843,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
-          },
-          {
-            "date": "2026-09-15",
-            "name": "Moore Alexander D.",
-            "role": "Director",
-            "shares": 510,
-            "price": 176.11,
-            "value": 89814,
-            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000022/xslF345X06/wk-form4_1789692829.xml"
           }
         ],
         "purchase_count": 3,
         "purchase_value": 122253519,
-        "sale_count": 146,
-        "sale_value": 246022330,
+        "sale_count": 139,
+        "sale_value": 243260038,
         "unique_purchasers": 1,
         "unique_sellers": 8
       },
@@ -2021,7 +2261,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 50"
+            "source": "Wilder RSI 52"
           },
           {
             "label": "MACD bullish",
@@ -2031,7 +2271,7 @@
           {
             "label": "Buyable pullback",
             "met": true,
-            "source": "-8.5% off high"
+            "source": "-7.4% off high"
           },
           {
             "label": "Volume confirms",
@@ -2039,28 +2279,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-14",
-        "last_close": 175.89
+        "as_of": "2026-12-15",
+        "last_close": 177.96
       },
       "long_term": {
-        "last": 175.89,
-        "ytd_return": 4.78,
-        "cagr_1y": -4.03,
-        "cagr_3y": 113.12,
-        "cagr_5y": 57.26,
-        "ma200": 157.05,
-        "ma50": 180.84,
-        "ma200_dist": 12.0,
+        "last": 177.96,
+        "ytd_return": 6.02,
+        "cagr_1y": -2.89,
+        "cagr_3y": 115.68,
+        "cagr_5y": 56.42,
+        "ma200": 157.21,
+        "ma50": 180.62,
+        "ma200_dist": 13.2,
         "in_uptrend": true,
         "high_52w": 209.05,
         "low_52w": 107.27,
-        "drawdown": -15.86,
-        "range_pos": 67.4,
-        "rsi": 50.2,
+        "drawdown": -14.87,
+        "range_pos": 69.5,
+        "rsi": 51.8,
         "dca_score": 1,
         "dca_rating": "ELEVATED",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       }
     },
     "TSLA": {
@@ -2069,6 +2309,24 @@
         "lookback_days": 90,
         "purchases": [],
         "sales": [
+          {
+            "date": "2026-12-14",
+            "name": "Zhu Xiaotong",
+            "role": "SVP",
+            "shares": 19970,
+            "price": 363.7,
+            "value": 7263109,
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "Zhu Xiaotong",
+            "role": "SVP",
+            "shares": 13000,
+            "price": 366.15,
+            "value": 4759937,
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml"
+          },
           {
             "date": "2026-12-07",
             "name": "Taneja Vaibhav",
@@ -2081,10 +2339,10 @@
         ],
         "purchase_count": 0,
         "purchase_value": 0,
-        "sale_count": 1,
-        "sale_value": 1056782,
+        "sale_count": 3,
+        "sale_value": 13079828,
         "unique_purchasers": 0,
-        "unique_sellers": 1
+        "unique_sellers": 2
       },
       "recent_filings": [
         {
@@ -2145,7 +2403,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 44"
+            "source": "Wilder RSI 45"
           },
           {
             "label": "MACD bullish",
@@ -2154,37 +2412,37 @@
           },
           {
             "label": "Buyable pullback",
-            "met": false,
-            "source": "-15.8% off high"
+            "met": true,
+            "source": "-14.9% off high"
           },
           {
             "label": "Volume confirms",
-            "met": true,
+            "met": false,
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-14",
-        "last_close": 362.57
+        "as_of": "2026-12-15",
+        "last_close": 366.18
       },
       "long_term": {
-        "last": 362.57,
-        "ytd_return": -17.23,
-        "cagr_1y": -23.79,
-        "cagr_3y": 12.68,
-        "cagr_5y": 3.26,
-        "ma200": 379.61,
-        "ma50": 381.87,
-        "ma200_dist": -4.49,
+        "last": 366.18,
+        "ytd_return": -16.41,
+        "cagr_1y": -22.97,
+        "cagr_3y": 13.29,
+        "cagr_5y": 3.33,
+        "ma200": 379.43,
+        "ma50": 381.62,
+        "ma200_dist": -3.49,
         "in_uptrend": true,
         "high_52w": 489.88,
         "low_52w": 298.32,
-        "drawdown": -25.99,
-        "range_pos": 33.5,
-        "rsi": 44.0,
+        "drawdown": -25.25,
+        "range_pos": 35.4,
+        "rsi": 45.4,
         "dca_score": 4,
         "dca_rating": "BARGAIN",
         "dca_rating_class": "positive",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       }
     },
     "NVDA": {
@@ -2193,6 +2451,33 @@
         "lookback_days": 90,
         "purchases": [],
         "sales": [
+          {
+            "date": "2026-12-14",
+            "name": "Teter Timothy S.",
+            "role": "EVP, General Counsel and Sec",
+            "shares": 4629,
+            "price": 127.28,
+            "value": 589177,
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "Teter Timothy S.",
+            "role": "EVP, General Counsel and Sec",
+            "shares": 16700,
+            "price": 128.53,
+            "value": 2146439,
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
+          },
+          {
+            "date": "2026-12-14",
+            "name": "Teter Timothy S.",
+            "role": "EVP, General Counsel and Sec",
+            "shares": 9134,
+            "price": 129.16,
+            "value": 1179758,
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
+          },
           {
             "date": "2026-12-10",
             "name": "Kress Colette",
@@ -2412,8 +2697,8 @@
         ],
         "purchase_count": 0,
         "purchase_value": 0,
-        "sale_count": 24,
-        "sale_value": 320162894,
+        "sale_count": 27,
+        "sale_value": 324078268,
         "unique_purchasers": 0,
         "unique_sellers": 4
       },
@@ -2450,7 +2735,7 @@
         }
       ],
       "veteran_signal": {
-        "score": 1,
+        "score": 0,
         "signal": "wait",
         "status_text": "\u26aa WAIT",
         "summary": "Conditions don't favor a new entry today. Better setups typically appear within days or weeks \u2014 patience pays.",
@@ -2469,8 +2754,8 @@
           },
           {
             "label": "RSI bounce setup",
-            "met": true,
-            "source": "Wilder RSI 31"
+            "met": false,
+            "source": "Wilder RSI 29"
           },
           {
             "label": "MACD bullish",
@@ -2480,7 +2765,7 @@
           {
             "label": "Buyable pullback",
             "met": false,
-            "source": "-27.9% off high"
+            "source": "-30.5% off high"
           },
           {
             "label": "Volume confirms",
@@ -2488,28 +2773,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-14",
-        "last_close": 123.62
+        "as_of": "2026-12-15",
+        "last_close": 119.22
       },
       "long_term": {
-        "last": 123.62,
-        "ytd_return": -34.54,
-        "cagr_1y": -29.96,
-        "cagr_3y": 36.26,
-        "cagr_5y": 34.26,
-        "ma200": 199.97,
-        "ma50": 182.63,
-        "ma200_dist": -38.18,
+        "last": 119.22,
+        "ytd_return": -36.87,
+        "cagr_1y": -32.39,
+        "cagr_3y": 33.62,
+        "cagr_5y": 33.85,
+        "ma200": 199.65,
+        "ma50": 180.24,
+        "ma200_dist": -40.29,
         "in_uptrend": false,
         "high_52w": 239.24,
-        "low_52w": 123.62,
-        "drawdown": -48.33,
+        "low_52w": 119.22,
+        "drawdown": -50.17,
         "range_pos": 0.0,
-        "rsi": 31.1,
+        "rsi": 29.4,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       }
     }
   }
