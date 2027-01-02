@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2027-01-01T01:58:06.633710+00:00",
-  "updated_human": "2027-01-01 01:58 UTC",
+  "updated_utc": "2027-01-02T02:05:36.387322+00:00",
+  "updated_human": "2027-01-02 02:05 UTC",
   "macro": {
     "vix": {
       "value": 17.69,
-      "previous": 16.82,
-      "change_pct": 5.17
+      "previous": 17.69,
+      "change_pct": 0.0
     },
     "ten_year_yield": {
       "value": 5.2,
@@ -413,7 +413,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 43"
+            "source": "Wilder RSI 41"
           },
           {
             "label": "MACD bullish",
@@ -423,7 +423,7 @@
           {
             "label": "Buyable pullback",
             "met": false,
-            "source": "-20.4% off high"
+            "source": "-22.5% off high"
           },
           {
             "label": "Volume confirms",
@@ -431,28 +431,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-30",
-        "last_close": 698.22
+        "as_of": "2026-12-31",
+        "last_close": 680.03
       },
       "long_term": {
-        "last": 698.22,
-        "ytd_return": 121.36,
-        "cagr_1y": 138.74,
-        "cagr_3y": 104.29,
-        "cagr_5y": 48.93,
-        "ma200": 814.46,
-        "ma50": 765.08,
-        "ma200_dist": -14.27,
+        "last": 680.03,
+        "ytd_return": 115.6,
+        "cagr_1y": 138.41,
+        "cagr_3y": 102.36,
+        "cagr_5y": 48.11,
+        "ma200": 815.55,
+        "ma50": 760.76,
+        "ma200_dist": -16.62,
         "in_uptrend": false,
         "high_52w": 1213.56,
         "low_52w": 285.41,
-        "drawdown": -42.47,
-        "range_pos": 44.5,
-        "rsi": 43.3,
+        "drawdown": -43.96,
+        "range_pos": 42.5,
+        "rsi": 41.5,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-30"
+        "as_of": "2026-12-31"
       }
     },
     "AVGO": {
@@ -832,12 +832,12 @@
         }
       ],
       "veteran_signal": {
-        "score": 1,
-        "signal": "wait",
-        "status_text": "\u26aa WAIT",
-        "summary": "Conditions don't favor a new entry today. Better setups typically appear within days or weeks \u2014 patience pays.",
-        "light_class": "gray",
-        "status_class": "gray",
+        "score": 2,
+        "signal": "watch",
+        "status_text": "\ud83d\udfe1 WATCH",
+        "summary": "Some positives but not enough confirmation. Wait for more conditions to align before committing capital.",
+        "light_class": "yellow",
+        "status_class": "yellow",
         "checks": [
           {
             "label": "Above 200-day MA",
@@ -852,7 +852,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 62"
+            "source": "Wilder RSI 59"
           },
           {
             "label": "MACD bullish",
@@ -861,8 +861,8 @@
           },
           {
             "label": "Buyable pullback",
-            "met": false,
-            "source": "-2.9% off high"
+            "met": true,
+            "source": "-4.6% off high"
           },
           {
             "label": "Volume confirms",
@@ -870,28 +870,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-30",
-        "last_close": 393.69
+        "as_of": "2026-12-31",
+        "last_close": 386.85
       },
       "long_term": {
-        "last": 393.69,
-        "ytd_return": 13.25,
-        "cagr_1y": 12.54,
-        "cagr_3y": 53.81,
-        "cagr_5y": 42.9,
-        "ma200": 370.44,
-        "ma50": 341.88,
-        "ma200_dist": 6.28,
+        "last": 386.85,
+        "ytd_return": 11.29,
+        "cagr_1y": 11.78,
+        "cagr_3y": 52.86,
+        "cagr_5y": 42.38,
+        "ma200": 370.77,
+        "ma50": 342.93,
+        "ma200_dist": 4.34,
         "in_uptrend": false,
         "high_52w": 481.57,
         "low_52w": 291.53,
-        "drawdown": -18.25,
-        "range_pos": 53.8,
-        "rsi": 62.5,
-        "dca_score": 1,
-        "dca_rating": "ELEVATED",
+        "drawdown": -19.67,
+        "range_pos": 50.2,
+        "rsi": 59.1,
+        "dca_score": 2,
+        "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-30"
+        "as_of": "2026-12-31"
       }
     },
     "PLTR": {
@@ -2274,7 +2274,7 @@
         }
       ],
       "veteran_signal": {
-        "score": 4,
+        "score": 3,
         "signal": "buy",
         "status_text": "\ud83d\udfe2 BUY",
         "summary": "Several bullish conditions present. Reasonable for a partial position; consider scaling in rather than going all-in.",
@@ -2294,7 +2294,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 71"
+            "source": "Wilder RSI 68"
           },
           {
             "label": "MACD bullish",
@@ -2304,36 +2304,36 @@
           {
             "label": "Buyable pullback",
             "met": false,
-            "source": "-1.5% off high"
+            "source": "-2.6% off high"
           },
           {
             "label": "Volume confirms",
-            "met": true,
+            "met": false,
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-30",
-        "last_close": 212.92
+        "as_of": "2026-12-31",
+        "last_close": 210.54
       },
       "long_term": {
-        "last": 212.92,
-        "ytd_return": 26.84,
-        "cagr_1y": 17.75,
-        "cagr_3y": 134.68,
-        "cagr_5y": 63.14,
-        "ma200": 159.77,
-        "ma50": 181.53,
-        "ma200_dist": 33.26,
+        "last": 210.54,
+        "ytd_return": 25.43,
+        "cagr_1y": 18.46,
+        "cagr_3y": 133.62,
+        "cagr_5y": 62.73,
+        "ma200": 160.05,
+        "ma50": 181.89,
+        "ma200_dist": 31.55,
         "in_uptrend": true,
         "high_52w": 212.92,
         "low_52w": 107.27,
-        "drawdown": 0.0,
-        "range_pos": 100.0,
-        "rsi": 70.6,
+        "drawdown": -1.12,
+        "range_pos": 97.7,
+        "rsi": 67.6,
         "dca_score": 0,
         "dca_rating": "PREMIUM",
         "dca_rating_class": "negative",
-        "as_of": "2026-12-30"
+        "as_of": "2026-12-31"
       }
     },
     "TSLA": {
@@ -2424,7 +2424,7 @@
           {
             "label": "RSI bounce setup",
             "met": false,
-            "source": "Wilder RSI 52"
+            "source": "Wilder RSI 54"
           },
           {
             "label": "MACD bullish",
@@ -2434,7 +2434,7 @@
           {
             "label": "Buyable pullback",
             "met": true,
-            "source": "-10.0% off high"
+            "source": "-9.4% off high"
           },
           {
             "label": "Volume confirms",
@@ -2442,28 +2442,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-30",
-        "last_close": 387.54
+        "as_of": "2026-12-31",
+        "last_close": 389.99
       },
       "long_term": {
-        "last": 387.54,
-        "ytd_return": -11.53,
-        "cagr_1y": -14.73,
-        "cagr_3y": 16.02,
-        "cagr_5y": -0.63,
-        "ma200": 378.8,
-        "ma50": 384.42,
-        "ma200_dist": 2.31,
+        "last": 389.99,
+        "ytd_return": -10.98,
+        "cagr_1y": -13.29,
+        "cagr_3y": 16.25,
+        "cagr_5y": -0.5,
+        "ma200": 378.75,
+        "ma50": 384.74,
+        "ma200_dist": 2.97,
         "in_uptrend": true,
-        "high_52w": 454.43,
+        "high_52w": 451.67,
         "low_52w": 298.32,
-        "drawdown": -14.72,
-        "range_pos": 57.2,
-        "rsi": 52.4,
+        "drawdown": -13.66,
+        "range_pos": 59.8,
+        "rsi": 53.5,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-30"
+        "as_of": "2026-12-31"
       }
     },
     "NVDA": {
@@ -2684,12 +2684,12 @@
         }
       ],
       "veteran_signal": {
-        "score": 3,
-        "signal": "buy",
-        "status_text": "\ud83d\udfe2 BUY",
-        "summary": "Several bullish conditions present. Reasonable for a partial position; consider scaling in rather than going all-in.",
-        "light_class": "green",
-        "status_class": "green",
+        "score": 2,
+        "signal": "watch",
+        "status_text": "\ud83d\udfe1 WATCH",
+        "summary": "Some positives but not enough confirmation. Wait for more conditions to align before committing capital.",
+        "light_class": "yellow",
+        "status_class": "yellow",
         "checks": [
           {
             "label": "Above 200-day MA",
@@ -2703,8 +2703,8 @@
           },
           {
             "label": "RSI bounce setup",
-            "met": true,
-            "source": "Wilder RSI 44"
+            "met": false,
+            "source": "Wilder RSI 43"
           },
           {
             "label": "MACD bullish",
@@ -2714,7 +2714,7 @@
           {
             "label": "Buyable pullback",
             "met": true,
-            "source": "-10.9% off high"
+            "source": "-11.5% off high"
           },
           {
             "label": "Volume confirms",
@@ -2722,28 +2722,28 @@
             "source": "Wyckoff"
           }
         ],
-        "as_of": "2026-12-30",
-        "last_close": 136.67
+        "as_of": "2026-12-31",
+        "last_close": 134.85
       },
       "long_term": {
-        "last": 136.67,
-        "ytd_return": -27.63,
-        "cagr_1y": -27.14,
-        "cagr_3y": 41.69,
-        "cagr_5y": 35.42,
-        "ma200": 197.43,
-        "ma50": 162.61,
-        "ma200_dist": -30.77,
+        "last": 134.85,
+        "ytd_return": -28.59,
+        "cagr_1y": -27.71,
+        "cagr_3y": 41.02,
+        "cagr_5y": 35.03,
+        "ma200": 197.19,
+        "ma50": 160.98,
+        "ma200_dist": -31.62,
         "in_uptrend": false,
         "high_52w": 239.24,
         "low_52w": 119.22,
-        "drawdown": -42.87,
-        "range_pos": 14.5,
-        "rsi": 43.8,
+        "drawdown": -43.63,
+        "range_pos": 13.0,
+        "rsi": 42.5,
         "dca_score": 2,
         "dca_rating": "FAIR VALUE",
         "dca_rating_class": "warning",
-        "as_of": "2026-12-30"
+        "as_of": "2026-12-31"
       }
     }
   }
